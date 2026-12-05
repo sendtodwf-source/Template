@@ -9,20 +9,12 @@ public class Customer
         _name = name;
         _address = address;
     }
-
-    public bool IsInUSA()
+    public string GetName()
     {
-        string country =_address.GetCountry();
-        bool close = false;
-
-        if (country.ToLower() == "usa")
-        {
-            close = true;
-        }
-        else
-        {
-            close = false;
-        }
-        return close;
+        return _name;
+    }
+    public Address GetAddress()
+    {
+        return _address;
     }
 }

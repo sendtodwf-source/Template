@@ -25,12 +25,26 @@ public class Product
     {
         _price = price;
     }
-
     public void SetQuantity(int quantity)
     {
         _quantity = quantity;
     }
-
+        public string GetName()
+    {
+        return _pName;
+    }
+        public string GetPId()
+    {
+        return _pId;
+    }
+        public decimal GetUnitPrice()
+    {
+        return _price;
+    }
+        public int GetQuantity()
+    {
+        return _quantity;
+    }
     public decimal GetCost()
     {
         return _price * _quantity;

@@ -1,6 +1,5 @@
 public class Address
     {
-        private string _houseNum;
         private string _street;
         private string _city;
         private string _stateOrProvence;
@@ -8,14 +7,28 @@ public class Address
 
         public Address(string houseNum,string street,string city, string stateOrProvence, string country)
         {
-            _houseNum = houseNum;
             _street = street;
             _city = city;
             _stateOrProvence = stateOrProvence;
             _country = country;
         }
-        public string GetCountry()
+        public string AllInfo()
         {
-            return _country;
+            return $"{_street}, {_city},\n{_stateOrProvence}, {_country}";
+        }
+        public bool IsInUSA()
+        {
+            string country = _country;
+            bool close = false;
+
+            if (country.ToLower() == "usa")
+            {
+                close = true;
+            }
+            else
+            {
+                close = false;
+            }
+            return close;
         }
     }
