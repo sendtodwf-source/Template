@@ -1,0 +1,45 @@
+Foundation 4
+
+Program 1: Abstraction with YouTube Videos
+
+Specification: 
+I will use abstraction to track a simulation of a program that tracks Youtube videos and the comments that run with them. The program will display 3-4 videos each with their corresponding comments section.
+
+VIDEO CLASS
+Each video should have... 
+A class for Videos
+- Title
+- Author
+- Length of Video (in seconds)
+- [comments section] A list of comments (More info below)
+
+COMMENTS CLASS
+- Name of Commenter
+- Comment text.
+
+Main program:
+Show 3-4 videos with comments section.
+
+Program 2: Encapsulation with Online Ordering
+
+Specification:
+I will use Encapsulation to create a simulation of an online program that tracks ordering. The program will have four classes, one responsible for the order (which holds the product name, the customer who ordered that product, and the address to which the product will be delivered)
+
+ORDER CLASS
+- List of products and customer.
+- Methods that return order info: (Total cost of order [Calculated sum of products], packing label [Name and product ID of each product] , or shipping label [Name and address of Customer])
+
+PRODUCT CLASS
+- Contains: Product Name, ID, Price per unit, quantity of product order
+- Method: (Get above info) Total cost
+
+Customer:
+
+Program 3: Inheritance with Event Planning
+A program that organizes different types of events. Namely, lectures, receptions, and outdoor gatherings. All of these will inheirit functionality from an "Event" base class. The base class will also have an address class that all the children classes can inheirit.
+
+Program 4: Polymorphism with Exercise Tracking
+Create a simulation of an application that will track thier exercises. Each exercise has a distance, a speed, a pace , and a summary display that includes all of the prior information with the date on which it was completed.
+
+
+
