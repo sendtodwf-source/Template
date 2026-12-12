@@ -5,7 +5,7 @@ public class Video
     int _vidLen; // The length of the video in seconds
     List<Comment> _comments = new List<Comment>();
 
-    public Video(string title, string author, int vidLen, List<Comment> comments)
+    public Video(string title, string author, int vidLen, List<Comment> comments)//Creating the constructor
     {
         _title = title;
         _author = author;
@@ -13,7 +13,7 @@ public class Video
         _comments = comments;
     }
 
-    public string GetTimeFormat()
+    public string GetTimeFormat() //Getting the time format to split the information into a clock-like display from the seconds duration
     {
         int hours = 0;
         int minutes = 0;
@@ -40,7 +40,7 @@ public class Video
         return $"{hours}:{minutes}:{seconds}";
     }
     
-    public string GetFullVid()
+    public string GetFullVid() // Fancy formatting using ASCII art to display the video
     {
         return @$"================================================================
 =                                                              =
@@ -62,11 +62,11 @@ public class Video
 - {_author} -";
     }
 
-    public int GetCommentCount()
+    public int GetCommentCount() //Returning the amount of comments in the local comments List
     {
         return _comments.Count();
     }
-    public string GetCommentsSection()
+    public string GetCommentsSection() //Returns a string format of a comment for the comments section
     {
         string getInfo = "";
         string name = "";

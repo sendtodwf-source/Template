@@ -8,7 +8,7 @@ public class Order
         _products = products;
         _customer = customer;
     }
-    public string GetInvoice()
+    public string GetInvoice() // Returns a string with all the invoice info of the order being placed
     {
         string section = "\n";
         string pName = "";
@@ -41,13 +41,13 @@ public class Order
         return orderPrint;
     }
 
-    public string GetShipping()
+    public string GetShipping() // Returns a string with all the shipping info of the order being placed
     {
         string shipping = $"Customer: {_customer.GetName()}\nAddress: {_customer.GetAddress().AllInfo()}";
         return shipping;
     }
 
-        public string GetPacking()
+        public string GetPacking() // Returns a string of the packing info of the order being placed
     {
         string section = "";
         string pName = "";

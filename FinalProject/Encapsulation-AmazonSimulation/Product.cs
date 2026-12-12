@@ -1,4 +1,4 @@
-public class Product
+public class Product // This is a basic class and doesn't need much commentary
 {
     private string _pName;
     private string _pId;
